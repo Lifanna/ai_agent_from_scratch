@@ -26,3 +26,5 @@ dist-ssr
 ./node_modules
 
 backend/.env
+
+backend/mcp/env
